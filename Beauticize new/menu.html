@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beauticize - Products</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="images/logo.png" alt="Beauticize Logo" height="50">
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <a href="#">Menu ▼</a>
+          <ul class="dropdown-content">
+            <li><a href="menu.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="products">
+    <h2>Our Products</h2>
+    <div class="product-list">
+      
+      <div class="product">
+        <img src="images/lipstick.jpg" alt="Lipstick">
+        <h3>Luxury Lipstick</h3>
+        <p>A creamy, long-lasting lipstick that keeps your lips hydrated and vibrant.</p>
+        <p class="price">$10</p>
+        <button onclick="addToCart('Lipstick', 10)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="images/foundation.jpg" alt="Foundation">
+        <h3>Flawless Foundation</h3>
+        <p>Full coverage foundation with a natural matte finish, perfect for all skin types.</p>
+        <p class="price">$20</p>
+        <button onclick="addToCart('Foundation', 20)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="images/perfume.jpg" alt="Perfume">
+        <h3>Signature Perfume</h3>
+        <p>A long-lasting fragrance that blends floral and fruity notes for elegance.</p>
+        <p class="price">$30</p>
+        <button onclick="addToCart('Perfume', 30)">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>
+</html>

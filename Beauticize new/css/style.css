@@ -1,0 +1,242 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #ffe6f2;
+}
+
+header {
+  background: #ff66b2;
+  padding: 10px 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: #fff;
+  min-width: 150px;
+  top: 100%;
+  left: 0;
+  z-index: 1000;
+}
+
+.dropdown-content li {
+  border-bottom: 1px solid #ddd;
+}
+
+.dropdown-content li a {
+  color: #ff66b2;
+  padding: 10px;
+  display: block;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.hero {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.hero-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.btn {
+  background: #ff66b2;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.highlights {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  background: #fff;
+}
+
+.highlights .highlight {
+  width: 30%;
+  text-align: center;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 30px;
+}
+
+.product {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: #ff3399;
+}
+
+.product button {
+  background: #ff66b2;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.cart, .checkout, .contact {
+  padding: 30px;
+}
+
+form input, form textarea, form button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+  margin-top: 15px;
+}
+/* Featured Section */
+.featured {
+  background: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+.featured h2 {
+  margin-bottom: 30px;
+  color: #ff3399;
+}
+.featured .product-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.featured .product {
+  background: #ffe6f2;
+  padding: 15px;
+  border-radius: 8px;
+  width: 250px;
+}
+
+/* About Section */
+.about {
+  padding: 50px 20px;
+  text-align: center;
+  background: #fff0f5;
+}
+.about p {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* Testimonials */
+.testimonials {
+  background: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+.testimonial-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.testimonial {
+  background: #ffe6f2;
+  padding: 20px;
+  border-radius: 8px;
+  width: 250px;
+  font-style: italic;
+}
+
+/* Newsletter */
+.newsletter {
+  background: #ff66b2;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+.newsletter form {
+  margin-top: 15px;
+}
+.newsletter input {
+  padding: 10px;
+  width: 250px;
+  border: none;
+  border-radius: 5px;
+}
+.newsletter button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 5px;
+  background: white;
+  color: #ff66b2;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background: #ff3399;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+footer a {
+  color: white;
+  text-decoration: underline;
+}

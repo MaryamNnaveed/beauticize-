@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beauticize - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="images/logo.png" alt="Beauticize Logo" height="50">
+      </div>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li class="dropdown">
+          <a href="#">Menu ▼</a>
+          <ul class="dropdown-content">
+            <li><a href="menu.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <img src="images/beauty-banner.jpg" alt="Beauty Banner" class="hero-img">
+    <div class="hero-text">
+      <h1>Glow with Beauticize ✨</h1>
+      <p>Discover premium beauty products made for your shine.</p>
+      <a href="menu.html" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="featured">
+    <h2>🌟 Featured Products</h2>
+    <div class="product-list">
+      <div class="product">
+        <img src="images/lipstick.jpg" alt="Lipstick">
+        <h3>Luxury Lipstick</h3>
+        <p>$10</p>
+        <a href="menu.html" class="btn">View</a>
+      </div>
+      <div class="product">
+        <img src="images/foundation.jpg" alt="Foundation">
+        <h3>Flawless Foundation</h3>
+        <p>$20</p>
+        <a href="menu.html" class="btn">View</a>
+      </div>
+      <div class="product">
+        <img src="images/perfume.jpg" alt="Perfume">
+        <h3>Signature Perfume</h3>
+        <p>$30</p>
+        <a href="menu.html" class="btn">View</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <h2>💖 About Beauticize</h2>
+    <p>
+      Beauticize is more than just makeup — it’s a lifestyle.  
+      We believe in empowering beauty lovers with products that  
+      highlight natural elegance, while caring for your skin.  
+    </p>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>✨ What Our Customers Say</h2>
+    <div class="testimonial-list">
+      <div class="testimonial">
+        <p>"The lipstick is gorgeous! Stays all day and feels so smooth."</p>
+        <span>- Ayesha</span>
+      </div>
+      <div class="testimonial">
+        <p>"I love the perfume! I get compliments every time I wear it."</p>
+        <span>- Sara</span>
+      </div>
+      <div class="testimonial">
+        <p>"Best foundation I’ve ever used. Flawless coverage!"</p>
+        <span>- Mehak</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h2>📩 Join Our Beauty Community</h2>
+    <p>Subscribe for exclusive offers and beauty tips!</p>
+    <form onsubmit="event.preventDefault(); alert('Thank you for subscribing!')">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Beauticize. All rights reserved.</p>
+    <p><a href="contact.html">Contact Us</a> | <a href="menu.html">Shop</a></p>
+  </footer>
+</body>
+</html>
